@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+Data/spo_*
+Data/sample_topic_*
+Data/spo2637_stopwords.csv
+Results/sample_topic_*
+Results/Score_Topic_*
+
+# Virtual environments
+.venv
